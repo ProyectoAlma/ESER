@@ -28,6 +28,8 @@ EserWeb/
 ├── netlify.toml    → configuración de deploy (publish = ".")
 ├── favicon.png     → ícono del sitio
 ├── og.jpg          → imagen para compartir en redes (Open Graph)
+├── links/
+│   └── index.html  → landing de enlaces para el QR (eser.com.ar/links/)
 └── README.md       → este archivo
 ```
 
