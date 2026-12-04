@@ -71,7 +71,8 @@
   nav.links{display:flex; gap:1.7rem; align-items:center}
   nav.links a{font-size:.9rem; color:var(--muted); font-weight:600}
   nav.links a:hover{color:var(--ac)}
-  @media(max-width:880px){ nav.links{display:none} .nav-cta{display:none} }
+  .nav-links-m{display:none}
+  @media(max-width:880px){ nav.links{display:none} .nav-cta{display:none} .nav-links-m{display:inline-flex; padding:.55rem 1.15rem; font-size:.9rem} }
 
   /* HERO · moneda eser + calidez */
   .hero{position:relative; overflow:hidden; text-align:center; min-height:clamp(620px,88vh,860px); display:flex; align-items:center;
@@ -469,6 +470,7 @@
       <a href="/links/">Links</a>
     </nav>
     <a id="nav-yt" href="#seguir" class="btn btn-cyan nav-cta" target="_blank" rel="noopener">Ver en YouTube</a>
+    <a href="/links/" class="btn btn-cyan nav-links-m">Links</a>
   </div>
 </header>
 
@@ -677,6 +679,7 @@
         <a id="f-yt" href="#" target="_blank" rel="noopener">YouTube</a>
         <a id="f-sp" href="#" target="_blank" rel="noopener">Spotify</a>
         <a id="f-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="/links/">Todos los links</a>
       </div>
     </div>
     <div class="base"><small>© 2026 eser · Rene Boiero</small><small>Hacer visible aquello que permanece intangible.</small></div>
